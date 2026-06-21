@@ -1,0 +1,25 @@
+Build: "FounderOS"
+
+Features:
+- AI Co-Founder
+- Revenue Dashboard
+- Goal Tracker
+- Idea Validator
+- GitHub Analytics
+- Daily Tasks
+- Habit Tracker
+- Journal
+- AI Reports
+
+Stack:
+Next.js
+Supabase
+OpenAI
+Tailwind
+Shadcn
+Vercel
+
+Prompt:
+"Build a beautiful modern FounderOS with a dark theme,
+glassmorphism UI, analytics dashboard, authentication,
+AI assistant, responsive design, and production-ready code."
